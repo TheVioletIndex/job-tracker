@@ -1,7 +1,6 @@
 # Reading Tracker
 
-This is a reading tracker for book readers and lovers, that tracks the books that you've completed by title, and how many days 
-it took to read. it also allows you to add more books to the list.
+This is a reading tracker for book readers and lovers, that tracks the books that you've completed by title, and how many days it took to read. 
 
 ## The problem
 
@@ -15,8 +14,7 @@ You need nothing installed.
 1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
 2. you'll first see a big heading in purple titled "Reading tracker"
    second you'll see a small sentence under it that basically states the purpose of the tracker.
-   under that you'll see another heading titled "add books" which has a form under it that allows you to add the book name
-   and the days it took to read to the list. 
+   under that you'll see a list of book names as well as how many days it took to read.
 
 Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in your browser.
 
@@ -42,9 +40,9 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 
 ## What I would change next
 
-- I would work a bit more on the actual HTML and CSS of the project.
-- I would work on designing it better, maybe choosing a different background, font, and color.
-- I would also fix some of the gaping issues between each line on the list. 
+-Financial Feminist has been completed in 15 days
+-Clever Girl Finance has been completed in 10 days
+-Awaken the giant within has been completed in 30 days
 
 
 ## Files
