@@ -11,7 +11,7 @@ your progress as well as how many books you've got left to read. Makes tracking 
 
 You need nothing installed.
 
-1. Open the [live page]([your live address, which you add after turning on GitHub Pages]).
+1. Open the [[[live page](https://thevioletindex.github.io/job-tracker/)]
 2. you'll first see a big heading in purple titled "Reading tracker"
    second you'll see a small sentence under it that basically states the purpose of the tracker.
    under that you'll see a list of book names as well as how many days it took to read.
