@@ -26,7 +26,7 @@ function showBooks () {
     item.textContent = `${book.name} has been completed in ${book.daysToRead} days`;
     bookList.append(item);
   }
-  bookCount.textcontent = `${completedBooks} books to read`;
+  bookCount.textContent = `${completedBooks} books to read`;
 }
 
 showBooks();
