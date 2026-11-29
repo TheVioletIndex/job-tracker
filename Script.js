@@ -17,6 +17,20 @@ const books = [
 
 const completedBooks = books.filter((book) => book.completed === true);
 
+const bookList = document.querySelector("#book-list");
+const bookCount = document.querySelector("#book-count");
+
+function showBooks () {
+  for (const book of completedBooks) {
+    const item = document.createElement("li");
+    item.textContent = `${book.name} has been completed in ${book.daysToRead} days`;
+    bookList.append(item);
+  }
+  bookCount.textcontent = `${completedBooks} books to read`;
+}
+
+showBooks();
+
 completedBooks.sort((first, second) => second.daysToRead - first.daysToRead);
 
 console.log(completedBooks.length);
