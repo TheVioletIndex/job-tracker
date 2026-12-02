@@ -21,9 +21,11 @@ Or click "Code", then "Download ZIP", unzip the folder, and open `index.html` in
 ## What it looks like when it works
 
 ```
-"Awaken the giant within has been completed in 30"
-"Financial Feminist has been completed in 15"
-"Clever Girl Finance has been completed in 10"
+Awaken the giant within has been completed in 30 days
+Financial Feminist has been completed in 15 days
+Clever Girl Finance has been completed in 10 days
+
+3 books read
 ```
 
 ## How I built it
