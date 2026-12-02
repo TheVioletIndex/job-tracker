@@ -15,10 +15,6 @@ const books = [
   { name: "The 48 laws of power", daysToRead: 0, completed: false }
 ];
 
-function isActive (books) {
-  return books.completed === "true";
-}
-
 const completedBooks = books.filter((book) => book.completed === true);
 
 completedBooks.sort((first, second) => second.daysToRead - first.daysToRead);
@@ -38,7 +34,8 @@ function showBooks () {
     item.textContent = `${book.name} has been completed in ${book.daysToRead} days`;
     bookList.append(item);
   }
-  bookCount.textcontent = `${completedBooks} books to read`;
+  bookCount.textContent = `${completedBooks.length} books read`;
 }
 
+bookList.textContent = "";
 showBooks();
